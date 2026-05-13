@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product — Xploregen Discoveries</title>
+  <meta name="description" content="Detailed product information, downloads, and ordering for Xploregen catalog items." />
+  <link rel="icon" href="assets/logo-favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-screen-label="Product">
+
+<header class="site-header">
+  <div class="container wrap">
+    <a class="brand" href="index.html" aria-label="Xploregen home">
+      <span class="brand-logo" data-brand-mark></span>
+      <span>
+        <span class="brand-name">Xploregen</span>
+        <span class="brand-tag">Research-ready discoveries</span>
+      </span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="support.html">Support</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <a href="support.html" class="btn btn-header">Talk to a scientist</a>
+      <a href="cart.html" class="icon-btn" aria-label="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2 12h12l2-8H7"/></svg>
+        <span class="badge" data-cart-badge>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+  <div class="mbn-inner">
+    <a href="index.html" class="mbn-btn">
+      <span class="mbn-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 9v11h14V9"/></svg></span>
+      <span class="mbn-label">Home</span>
+    </a>
+    <a href="shop.html" class="mbn-btn">
+      <span class="mbn-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.5 12a2 2 0 01-2 1.7H7.5a2 2 0 01-2-1.7L4 7z"/><path d="M9 7V5a3 3 0 016 0v2"/></svg></span>
+      <span class="mbn-label">Shop</span>
+    </a>
+    <a href="about.html" class="mbn-btn">
+      <span class="mbn-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c1-3.5 4-5.5 7-5.5s6 2 7 5.5"/></svg></span>
+      <span class="mbn-label">About</span>
+    </a>
+    <a href="cart.html" class="mbn-btn">
+      <span class="mbn-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2 12h12l2-8H7"/></svg></span>
+      <span class="mbn-label">Cart</span>
+      <span class="mbn-badge" data-cart-badge style="display:none">0</span>
+    </a>
+  </div>
+</nav>
+
+<main>
+  <section style="padding:24px 0 0">
+    <div class="container" style="color:rgba(247, 251, 255, 0.72);font-family:var(--mono);font-size:10px;letter-spacing:0.14em;text-transform:uppercase">
+      <a href="index.html">Home</a> / <a href="shop.html">Catalog</a> / <span id="bc-cat">...</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="pd-grid" id="pd-grid"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-rule">
+        <span class="num">02</span><span class="line"></span><span class="label">Recommended alongside</span>
+      </div>
+      <div class="split-intro">
+        <div>
+          <h2 class="display">Build the workflow around it.</h2>
+        </div>
+        <p class="body body-lg">Related products chosen from the same category, so the rest of the experiment does not turn into a sourcing exercise.</p>
+      </div>
+      <div class="product-row no-scrollbar" id="related-row"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-logo" data-brand-mark></span>
+          <span>
+            <span class="brand-name">Xploregen</span>
+            <span class="brand-tag">Research-ready discoveries</span>
+          </span>
+        </a>
+        <p>In-house molecular biology reagents and consumables for research teams that want cleaner runs, faster dispatch, and more responsive support.</p>
+        <div class="footer-badges">
+          <span>QC validated</span>
+          <span>GST ready</span>
+          <span>Cold-chain aware</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>Catalog</h4>
+        <ul>
+          <li><a href="shop.html">All products</a></li>
+          <li><a href="shop.html?cat=Extraction">Extraction kits</a></li>
+          <li><a href="shop.html?cat=Reagents">Reagents</a></li>
+          <li><a href="shop.html?cat=Buffers">Buffers</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="support.html">Technical support</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="about.html#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Headquarters</h4>
+        <ul>
+          <li>401, 4AB Cross</li>
+          <li>Kasturi Nagar Main Rd</li>
+          <li>Bengaluru 560043, Karnataka</li>
+          <li>India</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-foot">
+      <span>© 2026 · Xploregen Discoveries</span>
+      <span>ISO 9001 · MSME · GST compliant ordering</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const params = new URLSearchParams(location.search);
+    const id = params.get('id') || 'xpat22m';
+    const p = window.XG_PRODUCTS.find((x) => x.id === id) || window.XG_PRODUCTS[0];
+    const grid = document.getElementById('pd-grid');
+    const bcCat = document.getElementById('bc-cat');
+    bcCat.textContent = p.cat;
+    document.title = p.name + ' — Xploregen Discoveries';
+
+    grid.innerHTML = `
+      <div class="pd-visual">
+        ${window.XG_productVisual({ ...p })}
+        <div style="position:absolute;top:14px;left:18px;font-family:var(--mono);font-size:10px;letter-spacing:0.14em;color:rgba(247,251,255,0.62);text-transform:uppercase">${p.sku} · ${p.cat}</div>
+        ${p.tag ? `<div style="position:absolute;top:14px;right:18px;min-height:28px;padding:0 12px;border-radius:999px;background:rgba(247,251,255,0.12);color:var(--white);font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;display:inline-flex;align-items:center">${p.tag}</div>` : ''}
+      </div>
+      <div class="pd-info">
+        <div class="page-pills" style="margin-top:0;margin-bottom:6px">
+          <span class="cert" style="background:#f6f9fc">Made in Bengaluru</span>
+          <span class="cert" style="background:#f6f9fc">QC validated</span>
+          <span class="cert" style="background:#f6f9fc">Institution ready</span>
+        </div>
+        <h1>${p.name}</h1>
+        <div class="pd-price-row">
+          <span class="price">${window.XG_FMT_INR(p.price)}</span>
+          <span class="pd-subtext">excl. GST · ${p.prep}</span>
+        </div>
+        <p class="pd-blurb">Built for teams that need dependable prep quality and clearer downstream behavior. Each lot is positioned as a practical lab input, not just a catalog listing.</p>
+
+        <div class="spec-list">
+          <div class="row"><span class="k">Method</span><span class="v">${p.method}</span></div>
+          <div class="row"><span class="k">Pack size</span><span class="v">${p.prep}</span></div>
+          <div class="row"><span class="k">Performance</span><span class="v">${p.yield || '—'}</span></div>
+          ${p.applications ? `<div class="row"><span class="k">Applications</span><span class="v" style="max-width:360px">${p.applications}</span></div>` : ''}
+          <div class="row"><span class="k">Storage</span><span class="v">${p.storage || '4 °C · 24 months'}</span></div>
+          <div class="row"><span class="k">Dispatch</span><span class="v">24–48h from Bengaluru</span></div>
+        </div>
+
+        <div class="pd-downloads">
+          <div class="pd-downloads-label">Documents</div>
+          <div class="pd-downloads-row">
+            <a class="pd-dl-btn" href="downloads.html?sku=${p.sku}&doc=tds">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13M5 15l7 7 7-7"/><path d="M3 20h18"/></svg>
+              TDS
+            </a>
+            <a class="pd-dl-btn" href="downloads.html?sku=${p.sku}&doc=coa">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13M5 15l7 7 7-7"/><path d="M3 20h18"/></svg>
+              CoA
+            </a>
+            <a class="pd-dl-btn" href="downloads.html?sku=${p.sku}&doc=protocol">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13M5 15l7 7 7-7"/><path d="M3 20h18"/></svg>
+              Protocol
+            </a>
+          </div>
+        </div>
+
+        <div class="pd-cta-row">
+          <div class="qty-stepper">
+            <button id="qty-minus" aria-label="Decrease">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"/></svg>
+            </button>
+            <span class="v" id="qty-val">1</span>
+            <button id="qty-plus" aria-label="Increase">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+          <button class="btn btn-primary btn-lg" id="add-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2 12h12l2-8H7"/></svg>
+            Add to cart · <span id="add-total">${window.XG_FMT_INR(p.price)}</span>
+          </button>
+          <a class="btn btn-outline btn-lg" href="mailto:sales@xploregen.com?subject=Inquiry: ${encodeURIComponent(p.name)} (${p.sku})">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            Request quote
+          </a>
+        </div>
+
+        <div style="margin-top:14px;color:var(--ink-mute);font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase">
+          GST invoice available · Bulk pricing on PO · Cold-chain dispatch where required
+        </div>
+      </div>
+    `;
+
+    let qty = 1;
+    const qtyVal = document.getElementById('qty-val');
+    const addTotal = document.getElementById('add-total');
+    function syncQty() { qtyVal.textContent = qty; addTotal.textContent = window.XG_FMT_INR(p.price * qty); }
+    document.getElementById('qty-minus').addEventListener('click', () => { qty = Math.max(1, qty - 1); syncQty(); });
+    document.getElementById('qty-plus').addEventListener('click', () => { qty += 1; syncQty(); });
+    document.getElementById('add-btn').addEventListener('click', () => { window.XG_CART.add(p.id, qty); });
+
+    const related = window.XG_PRODUCTS.filter((x) => x.cat === p.cat && x.id !== p.id).slice(0, 4);
+    const list = related.length ? related : window.XG_FEATURED_IDS.filter((x) => x !== p.id).map((id) => window.XG_PRODUCTS.find((y) => y.id === id)).slice(0, 4);
+    const row = document.getElementById('related-row');
+    row.innerHTML = list.map((x) => `
+      <a class="product-card" href="product.html?id=${x.id}">
+        <div class="product-visual">${window.XG_productVisual(x)}<span class="sku">${x.sku}</span></div>
+        <div class="name">${x.name}</div>
+        <div class="meta">${x.cat} · ${x.prep}</div>
+        <div class="row"><span class="price">${window.XG_FMT_INR(x.price)}</span>
+          <button class="add" data-add="${x.id}">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Add
+          </button>
+        </div>
+      </a>
+    `).join('');
+    row.querySelectorAll('[data-add]').forEach((b) => {
+      b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); window.XG_CART.add(b.dataset.add, 1); });
+    });
+  });
+</script>
+</body>
+</html>
